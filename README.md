@@ -130,10 +130,69 @@ returns each quarter. Prefers email to calls. Suggested we move to
 
 ## How to start
 
-1. **Give your AI helper this link.** Say: *"Set up my memory wiki using https://github.com/remotehumans/wiki-memory-setup"*
-2. **Answer its questions.** It asks what the wiki is for, where to keep it and whether you want follow-up reminders. It installs the skill, builds the wiki and walks you through GitHub or your cloud drive if you pick one.
-3. **Try it.** It asks about one person you spoke to recently, files them, then shows you what the wiki knows about them.
-4. **Keep working as usual.** Your AI files new things as they come up. Once a week, say *"Check my wiki"*, or ask your AI helper to schedule it.
+### 1. Open your AI assistant on your computer
+
+Use an assistant that can create files and run commands on your computer. If it can only chat, switch to a desktop tool listed above. Copy this into the chat.
+
+```text
+Set up my memory wiki using https://github.com/remotehumans/wiki-memory-setup
+```
+
+**If it gives you a list of folders to create**, paste this instead of making them by hand.
+
+```text
+Please do the setup for me. Check what you can access, ask one question at a time and create the folders and files yourself. If you need me to approve something, tell me what it does.
+```
+
+### 2. Choose a home for your second brain
+
+Give it a name and a purpose, such as “My Brain, for clients and projects”. Ask the assistant to show you exactly where it will save the files.
+
+- **Trying it out?** Choose a private folder on this computer. Skip to step 4.
+- **Already use a cloud drive?** Choose a private, synced folder available offline. Skip to step 4.
+- **Using GitHub?** Choose a private repository (your own project folder on GitHub). Continue to step 3.
+
+### 3. Sign in to GitHub if you chose it
+
+Sign in or create an account on [GitHub](https://github.com/). Your assistant handles the computer setup. If it needs you to connect, it should show a one-time code in the chat. Open [GitHub device login](https://github.com/login/device), enter the code from the sign-in you just started, check the account and app, then authorise it. Keep your password on GitHub.
+
+**If the code expires, sign-in fails or a terminal window won't accept typing**, return to the chat and paste this.
+
+```text
+Check whether GitHub is already connected. If it isn't, start a fresh device sign-in and show me the link and code here. Don't ask me to type in a terminal. After I approve, verify the account and show me the private repository where you saved my wiki.
+```
+
+Check that GitHub shows **Private** before adding personal information.
+
+### 4. Check that a note survives a new chat
+
+Try this fictional example.
+
+```text
+Add this to my wiki. Sam Example and I discussed a workshop at the winter meetup. I promised to send Sam a sample agenda. Show me the saved page and tell me whether it has synced.
+```
+
+Open a fresh chat with access to the same folder. Ask “What did I promise Sam Example? Show me the source.” Look for **a sample agenda** and open the linked page. If the answer is missing, check the folder and whether the file was saved. For GitHub, check the page online too. Your desktop copy can be out of date.
+
+### 5. Connect another app or phone if you want to
+
+**Using Claude with GitHub?** Signing in on your computer and giving Claude access to your wiki are separate steps. Connect GitHub in Claude. If your wiki is missing, open [Claude on GitHub](https://github.com/apps/claude), choose **Install** or **Configure**, select the right account and grant access only to the wiki repository. An entry under **Authorized GitHub Apps** alone doesn't confirm repository access. Check **Installed GitHub Apps** too.
+
+In your Claude project, add the wiki files through [the GitHub integration](https://support.claude.com/en/articles/10167454-use-the-github-integration). Refresh the files after changes. If the connection breaks, reconnect GitHub and check the selected repository again.
+
+On your phone, open the same project and repeat the Sam question. Reading and saving are different. To test saving, ask the phone assistant to add “Sam prefers Tuesday” and check the actual file from your computer. If it hasn't changed, use the desktop assistant for updates until you have a working write connection.
+
+### 6. Make it yours
+
+Ask your assistant to remove the fictional test entry. Then try the [reverse interview](https://nodeunlock.notion.site/AI-101-with-Swiipr-19-November-2026-41d00db79f2281fab4ead3c50e07c452#41d00db79f2281049406de42e63c02e5) adapted for your first profile.
+
+```text
+I want you to do a reverse interview. Ask me one question at a time. Each question should build on the last one. Ask me up to 10 questions. The goal is to understand who I am, what I do, my business, my responsibilities and what I'm trying to achieve personally and professionally.
+```
+
+Ask for a summary, correct it and say “Save the agreed profile to my wiki and show me where it lives.” Ask about follow-up reminders if you want them. Once a week, say “Check my wiki”.
+
+### Optional manual installation
 
 If your helper cannot use the link, copy the skill into its skills folder yourself, then restart it:
 
