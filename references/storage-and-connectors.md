@@ -25,7 +25,7 @@ Rules:
 
 Go one step at a time and wait for the user at each step.
 
-1. Check for a GitHub account. If none, send them to https://github.com/signup and wait. "Continue with Google" is the quickest sign-up. If the page will not load or keeps failing, the browser is often out of date: update it or try another browser.
+1. Ask whether the user has a GitHub account. Explain that GitHub keeps an online copy and a history of changes. For a new user, open https://github.com/signup and guide them one screen at a time through Google, Apple or email signup, username selection and email verification. Existing users can sign in at https://github.com/login. Wait for confirmation. Never ask for passwords or email codes in chat.
 2. Check `git` is installed (`git --version`). If not, install it yourself (on a Mac, `xcode-select --install` or Homebrew).
 3. Install the GitHub CLI (`gh`) yourself if it is missing, then sign in without asking the user to type in a terminal:
    - Run `gh auth login --hostname github.com --git-protocol https --web` in the background and read its output.
@@ -33,14 +33,14 @@ Go one step at a time and wait for the user at each step.
    - Wait while they open the link, sign in, paste the code and click **Authorize**. Then check with `gh auth status`.
    - Many agent apps show terminal panes that cannot take typed input, so never ask the user to answer a prompt such as "Y/n" there.
 4. Create a **private** repository with `gh repo create <name> --private`, create the wiki with `--storage github --remote <repo URL>`, then push. Do the work yourself; only send the user to github.com if `gh` cannot be used.
-5. Explain in one line: every change is saved and can be undone, and other agents can use the same wiki.
+5. Verify the correct owner, private visibility and START_HERE.md on GitHub. Give the user the private link. Stop if verification fails. Explain that desktop access does not connect other AI apps. For Claude, guide them through Project knowledge → + → GitHub, paste the link, select the test page and sync. If missing, check the app installation below. Verify retrieval in a fresh chat before claiming read access. Verify an independent saved change before claiming write access.
 
 ## Connecting the wiki as context
 
 Once the wiki exists, offer to connect it to the other AI apps the user uses, so those apps can answer from it.
 
 - **GitHub:** Claude.ai and ChatGPT both offer GitHub connectors. Connect the private repository.
-  - **Claude:** connecting GitHub in Claude only signs in (it appears under GitHub Settings, Applications, **Authorized GitHub Apps**). Claude cannot see repositories until the Claude GitHub app is also **installed**: open https://github.com/apps/claude, click **Configure** or **Install**, pick the user's account, choose **All repositories** (or select the wiki repository) and save. It then appears under **Installed GitHub Apps**.
+  - **Claude:** connecting GitHub in Claude only signs in (it appears under GitHub Settings, Applications, **Authorized GitHub Apps**). Claude cannot see repositories until the Claude GitHub app is also **installed**: open https://github.com/apps/claude, click **Configure** or **Install**, pick the user's account, choose **Only select repositories** and select just the wiki and save. It then appears under **Installed GitHub Apps**.
   - **Claude Projects:** then open the project's settings and add the repository to the project's context, so chats in that project (including on the phone) can read the wiki while the computer is off.
 - **Google Drive:** Claude.ai and ChatGPT both offer Google Drive connectors. Point them at the wiki folder.
 - **OneDrive or SharePoint:** use the Microsoft 365 or SharePoint connector where the app offers one.
