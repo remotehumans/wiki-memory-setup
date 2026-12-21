@@ -152,9 +152,25 @@ Give it a name and a purpose, such as “My Brain, for clients and projects”. 
 - **Already use a cloud drive?** Choose a private, synced folder available offline. Skip to step 4.
 - **Using GitHub?** Choose a private repository (your own project folder on GitHub). Continue to step 3.
 
-### 3. Sign in to GitHub if you chose it
+### 3. Set up GitHub and connect your computer
 
-Sign in or create an account on [GitHub](https://github.com/). Your assistant handles the computer setup. If it needs you to connect, it should show a one-time code in the chat. Open [GitHub device login](https://github.com/login/device), enter the code from the sign-in you just started, check the account and app, then authorise it. Keep your password on GitHub.
+GitHub keeps an online copy of your files and a history of changes. It calls a project folder a **repository**. Your assistant will create that folder for you.
+
+**A. Create your free account**
+
+1. Open [GitHub sign-up](https://github.com/signup). Already have an account? [Sign in](https://github.com/login) and skip to B.
+2. Choose Google, Apple or email. Follow the prompts to choose your username and finish signing up.
+3. If GitHub asks you to verify your email, open the email from GitHub and follow its instructions. Enter any verification code on GitHub only.
+4. Check that you can see your profile picture or initials on GitHub. Leave that tab open and go back to your assistant.
+
+**B. Let your assistant save files from your computer**
+
+Tell it “I’m signed in. Please connect this computer to GitHub, create my private wiki and show me the link when it’s saved.”
+
+1. If your computer needs connecting, your assistant will show you a one-time code. Open [GitHub device login](https://github.com/login/device).
+2. Check the account, enter the code from the setup you just started and select **Continue**. Check the request is for **GitHub CLI**, the tool your assistant uses to save files. If the details match, select **Authorize**.
+3. Return to your assistant and say “I’ve approved it. Please check the connection and finish saving my files.”
+4. Open the link it gives you. Look for **Private** beside the folder name and a file called **START_HERE.md**. If either is missing, ask the assistant to check before you continue.
 
 **If the code expires, sign-in fails or a terminal window won't accept typing**, return to the chat and paste this.
 
@@ -176,9 +192,12 @@ Open a fresh chat with access to the same folder. Ask “What did I promise Sam 
 
 ### 5. Connect another app or phone if you want to
 
-**Using Claude with GitHub?** Signing in on your computer and giving Claude access to your wiki are separate steps. Connect GitHub in Claude. If your wiki is missing, open [Claude on GitHub](https://github.com/apps/claude), choose **Install** or **Configure**, select the right account and grant access only to the wiki repository. An entry under **Authorized GitHub Apps** alone doesn't confirm repository access. Check **Installed GitHub Apps** too.
+**Using Claude with GitHub?** Your computer can now save files. Claude still needs permission to see them in a project.
 
-In your Claude project, add the wiki files through [the GitHub integration](https://support.claude.com/en/articles/10167454-use-the-github-integration). Refresh the files after changes. If the connection breaks, reconnect GitHub and check the selected repository again.
+1. Open or create a project in Claude. Next to **Project knowledge**, click **+**, then **GitHub**. Sign in if asked.
+2. Paste the link to your private folder from step 3. If it appears, go to point 4.
+3. **Signed in but the folder is missing?** Follow Claude’s GitHub app link or open [Claude on GitHub](https://github.com/apps/claude). Choose **Install** or **Configure**, choose your account, then **Only select repositories**. Select your wiki and save. If your company manages access, request approval. Return to Claude and try the link again.
+4. Select the pages you want Claude to read, including Sam’s page. Check they appear in your project. Use **Sync** after changes to bring in the latest copy.
 
 On your phone, open the same project and repeat the Sam question. Reading and saving are different. To test saving, ask the phone assistant to add “Sam prefers Tuesday” and check the actual file from your computer. If it hasn't changed, use the desktop assistant for updates until you have a working write connection.
 
